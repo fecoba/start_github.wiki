@@ -3,7 +3,7 @@
 # Inicio
 
 Passos a serem seguidos:
-* Editar o arquivo;
+* [Editar o Arquivo](https://github.com/fecoba/start_github/wiki/Editar-Arquivo);
 * Escrever o conteúdo do arquivo;
 * Clicar no botão salvar;
 * Compilar o arquivo;
