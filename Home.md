@@ -1,10 +1,6 @@
 # Testando edição de Wiki para criação de arquivo README.md
 
-***
-
 # Inicio
-
-***
 
 Passos a serem seguidos:
 * Editar o arquivo;
