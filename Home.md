@@ -4,7 +4,7 @@
 
 Passos a serem seguidos:
 * [Editar o Arquivo](https://github.com/fecoba/start_github/wiki/Editar-Arquivo);
-* Escrever o conteúdo do arquivo;
+* [Escrever no arquivo](https://github.com/fecoba/start_github/wiki/Escrever-no-arquivo);
 * Clicar no botão salvar;
 * Compilar o arquivo;
 * Executá-lo para testes.
